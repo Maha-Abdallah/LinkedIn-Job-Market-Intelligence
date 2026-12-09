@@ -8,7 +8,7 @@ This portfolio project explores a snapshot of public LinkedIn job advertisements
 
 The project also audits the requested February 2024 period. The source snapshot contains only 9 records with an original_listed_time in February 2024, so February is treated as a limited audit slice rather than a representative monthly labour-market sample. Main descriptive analyses and the NLP experiment use the full dataset.
 Dataset source and attribution
-- Dataset: LinkedIn Job Postings (2023–2024)
+- Dataset: https://www.kaggle.com/datasets/arshkon/linkedin-job-postings?utm_source=chatgpt.com
 - Kaggle uploader / publisher: Arsh Koneru (arshkon)
 - Dataset description: A collection of more than 124,000 job-posting records from 2023–2024, accompanied by related company, skills, industry, benefits, and salary information.
 The raw dataset is not included in this repository. Download it from the Kaggle page above and follow the dataset page's current licence, attribution, and usage requirements before reusing or redistributing the source data.
